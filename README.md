@@ -20,6 +20,18 @@ This repository is intended for learning, teaching, and quick experimentation. E
   - Classes, constructors, inheritance, object instantiation, and operator overloads
 - **Standard Template Library**
   - Vector sorting and element deletion
+  
+## Finding an example
+
+| Area | Location |
+| --- | --- |
+| Basic language operators | `src/basic_operators/` |
+| Dynamic memory and arrays | `src/dynamic_memory_allocation/` |
+| Templates and generic code | `src/generic_programming/` |
+| Classes and OOP | `src/object_oriented_programming/` |
+| Functions and procedural concepts | `src/procedural_programming/` |
+| STL containers and algorithms | `src/standard_template_library/` |
+| Structures and structural inheritance | `src/structure_programming/` |
 
 ## Prerequisites
 
@@ -40,20 +52,6 @@ If you use Visual Studio Build Tools, open **Developer Command Prompt for VS** a
 
 ```powershell
 cl
-```
-
-### macOS
-
-Install Xcode Command Line Tools:
-
-```bash
-xcode-select --install
-```
-
-Verify the compiler:
-
-```bash
-clang++ --version
 ```
 
 ### Linux
@@ -117,17 +115,6 @@ Replace the source path and output name with the example you want to run.
 
 The C/C++ extension may create `.vscode/tasks.json` and `.vscode/launch.json` files when you configure build and debug tasks. Replace `file.cpp` and `app` with the source file and executable name you use.
 
-## Finding an example
-
-| Area | Location |
-| --- | --- |
-| Basic language operators | `src/basic_operators/` |
-| Dynamic memory and arrays | `src/dynamic_memory_allocation/` |
-| Templates and generic code | `src/generic_programming/` |
-| Classes and OOP | `src/object_oriented_programming/` |
-| Functions and procedural concepts | `src/procedural_programming/` |
-| STL containers and algorithms | `src/standard_template_library/` |
-| Structures and structural inheritance | `src/structure_programming/` |
 
 ## Contributing
 
