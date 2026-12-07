@@ -21,33 +21,57 @@ This repository is intended for learning, teaching, and quick experimentation. E
 - **Standard Template Library**
   - Vector sorting and element deletion
 
-## Repository structure
-
-```text
-cppFoundation/
-├── src/
-│   ├── basic_operators/
-│   ├── dynamic_memory_allocation/
-│   ├── generic_programming/
-│   ├── object_oriented_programming/
-│   ├── procedural_programming/
-│   ├── standard_template_library/
-│   └── structure_programming/
-└── notes/
-```
-
-Examples live under `src/`. The `notes/` directory contains supplementary C++ and VS Code notes.
-
 ## Prerequisites
 
-- A C++ compiler with C++11 support or newer
-- A terminal or IDE (for example, VS Code)
+Install a C++ compiler with C++11 support or newer and Visual Studio Code.
 
-Common C++ compilers include:
+### Windows
 
-- GCC (`g++`)
-- Clang (`clang++`)
-- Microsoft Visual C++ (`cl.exe`)
+1. Download and install [MinGW-w64](https://www.mingw-w64.org/downloads/) or [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022).
+2. During installation, include C++ compiler tools such as `g++` or `cl.exe`.
+3. Add the compiler's `bin` directory to the Windows `PATH` environment variable.
+4. Open a new terminal and verify the installation:
+
+```powershell
+g++ --version
+```
+
+If you use Visual Studio Build Tools, open **Developer Command Prompt for VS** and verify:
+
+```powershell
+cl
+```
+
+### macOS
+
+Install Xcode Command Line Tools:
+
+```bash
+xcode-select --install
+```
+
+Verify the compiler:
+
+```bash
+clang++ --version
+```
+
+### Linux
+
+Install the compiler with your distribution's package manager. For Debian or Ubuntu:
+
+```bash
+sudo apt update
+sudo apt install g++ build-essential
+```
+
+Verify the compiler:
+
+```bash
+g++ --version
+```
+
+Download and install [Visual Studio Code](https://code.visualstudio.com/) for Windows, macOS, or Linux.
 
 ## Getting started
 
@@ -77,13 +101,21 @@ Replace the source path and output name with the example you want to run.
 
 ## VS Code
 
-Open the repository in VS Code:
+1. Install the [C/C++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) from the Visual Studio Code Marketplace.
+2. Open the repository in VS Code:
 
-```bash
-code .
-```
+   ```bash
+   code .
+   ```
 
-Install a C/C++ extension and configure the compiler for your platform, then open a `.cpp` file and build or run it with your preferred task or terminal command.
+3. Open the `.cpp` file you want to run.
+4. Select the compiler by opening the Command Palette with `Ctrl+Shift+P`, searching for **C/C++: Select IntelliSense Configuration**, and choosing the installed compiler.
+5. Build and run the active file using one of these methods:
+   - Open the terminal and run `g++ -std=c++11 file.cpp -o app`, then execute `./app` or `.\app.exe`.
+   - In the VS Code menu, select **Run > Add Configuration** and choose **C++ (GDB/LLDB)** or **C++ (Windows)**.
+   - After the launch configuration is created, select **Run > Start Debugging** or press `F5`.
+
+The C/C++ extension may create `.vscode/tasks.json` and `.vscode/launch.json` files when you configure build and debug tasks. Replace `file.cpp` and `app` with the source file and executable name you use.
 
 ## Finding an example
 
@@ -96,18 +128,6 @@ Install a C/C++ extension and configure the compiler for your platform, then ope
 | Functions and procedural concepts | `src/procedural_programming/` |
 | STL containers and algorithms | `src/standard_template_library/` |
 | Structures and structural inheritance | `src/structure_programming/` |
-
-## Reusing examples
-
-The snippets are intentionally compact. To reuse an example:
-
-1. Open its source file and identify the concept demonstrated.
-2. Copy the relevant class, function, or section into your project.
-3. Add required headers and namespace declarations.
-4. Compile at the C++ standard used by your project.
-5. Adapt identifiers and input/output for your application.
-
-Keep the examples separate when learning or comparing concepts; some snippets demonstrate behavior or language features in isolation rather than as a complete application.
 
 ## Contributing
 
@@ -124,7 +144,3 @@ When contributing:
 2. Keep one primary concept per example.
 3. Use meaningful filenames and avoid modifying unrelated examples.
 4. Compile the source before submitting a change.
-
-## License
-
-No license has been specified for this repository. If you plan to reuse substantial portions outside personal study, please contact the repository owner or add a license through a project contribution.
