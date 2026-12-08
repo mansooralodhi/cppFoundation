@@ -1,4 +1,4 @@
-# cppFoundation
+# cppdojo
 
 A collection of standalone C++ examples covering core language concepts, object-oriented programming, and the Standard Template Library.
 
@@ -76,8 +76,8 @@ Download and install [Visual Studio Code](https://code.visualstudio.com/) for Wi
 Clone the repository:
 
 ```bash
-git clone https://github.com/mansooralodhi/cppFoundation.git
-cd cppFoundation
+git clone https://github.com/mansooralodhi/cppdojo.git
+cd cppdojo
 ```
 
 Examples are independent and do not require a build system or third-party libraries. Compile and run one source file as follows.
