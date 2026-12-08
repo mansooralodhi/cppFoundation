@@ -25,13 +25,13 @@ This repository is intended for learning, teaching, and quick experimentation. E
 
 | Area | Location |
 | --- | --- |
-| Basic language operators | `src/basic_operators/` |
-| Dynamic memory and arrays | `src/dynamic_memory_allocation/` |
-| Templates and generic code | `src/generic_programming/` |
-| Classes and OOP | `src/object_oriented_programming/` |
-| Functions and procedural concepts | `src/procedural_programming/` |
-| STL containers and algorithms | `src/standard_template_library/` |
-| Structures and structural inheritance | `src/structure_programming/` |
+| Basic language operators | `basic_operators/` |
+| Dynamic memory and arrays | `dynamic_memory_allocation/` |
+| Templates and generic code | `generic_programming/` |
+| Classes and OOP | `object_oriented_programming/` |
+| Functions and procedural concepts | `procedural_programming/` |
+| STL containers and algorithms | `standard_template_library/` |
+| Structures and structural inheritance | `structure_programming/` |
 
 ## Prerequisites
 
@@ -85,7 +85,7 @@ Examples are independent and do not require a build system or third-party librar
 ### GCC or Clang
 
 ```bash
-g++ -std=c++11 -Wall -Wextra src/procedural_programming/recursiveFactorial.cpp -o factorial
+g++ -std=c++11 -Wall -Wextra procedural_programming/recursiveFactorial.cpp -o factorial
 ./factorial
 ```
 
@@ -127,7 +127,7 @@ Contributions are welcome. Good additions include:
 
 When contributing:
 
-1. Place standalone sources in the appropriate `src/` subdirectory.
+1. Place standalone sources in the appropriate topic subdirectory.
 2. Keep one primary concept per example.
 3. Use meaningful filenames and avoid modifying unrelated examples.
 4. Compile the source before submitting a change.
